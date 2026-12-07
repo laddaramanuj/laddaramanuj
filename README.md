@@ -1,19 +1,40 @@
-<h1 align="center">Hi 👋, I'm laddaramanuj</h1>
-<h3 align="center">Turning Ideas into Reality with Code!</h3>
+# Hi, I'm Ramanuj Ladda 👋
 
-- 🌱 I’m currently learning **Data Science**
+**0-to-1 AI Product Engineer · Incoming @ OpenGov (Jan 2027)**  
+Turning messy, high-friction operational problems into live AI and full-stack products.
 
-- 👨‍💻 All of my projects are available at [https://github.com/laddaramanuj](https://github.com/laddaramanuj)
+- 🔭 Currently building **Open-Commerce** — AI agents that shop and pay on your behalf
+- 🚀 Shipped **5 live products** serving **600+ users** across analytics, government workflows, mental health, retail, and campus ops
+- 🌐 Portfolio & Writing: [laddaramanuj.com](https://laddaramanuj.com)
+- 📫 Reach me: [laddaramanuj@gmail.com](mailto:laddaramanuj@gmail.com)
 
-- 📫 How to reach me **laddaramanuj@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/ramanuj-ladda/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ramanuj-ladda/" height="30" width="40" /></a>
-<a href="https://kaggle.com/https://www.kaggle.com/laddaramanuj" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="https://www.kaggle.com/laddaramanuj" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/laddaramanuj/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/laddaramanuj/" height="30" width="40" /></a>
-</p>
+### Shipped Products
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> </p>
+| Product | What It Does | Impact |
+| :--- | :--- | :--- |
+| **Open-Commerce** | Autonomous AI agents that browse, shop, and pay for users | In active development |
+| **AnalytAI** | Multi-agent business analytics in plain English | Answers in ~1 min vs. a full working day |
+| **COEP CAS** | Automated faculty promotion & institutional paperwork | Cut 3–4 weeks of manual work to under 2 hours |
+| **Manasmitra** | 24/7 regional mental-health AI companion | 400+ users across Maharashtra |
+| **Pehav** | AI virtual trial room for fashion retailers | +25% conversion lift |
+| **Hostel Maintenance** | End-to-end complaint-to-repair tracking | Deployed across 10 hostels |
 
+---
+
+### Core Stack
+
+- **AI & Agents:** LangGraph, LangChain, RAG, Vector Databases, n8n, Claude Code, Codex
+- **Backend & Data:** Python (FastAPI, Flask), TypeScript (Node.js, Hono), PostgreSQL, MySQL, Drizzle ORM
+- **Frontend:** React, TypeScript, Tailwind CSS, Vite
+- **Infra & Deployment:** Docker, Cloudflare, Google Cloud (GCP), Vercel, Caddy, Bare Metal
+
+---
+
+### Connect
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-laddaramanuj.com-000000?style=flat-square&logo=vercel&logoColor=white)](https://laddaramanuj.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ramanuj_Ladda-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramanuj-ladda/)
+[![X](https://img.shields.io/badge/X-@LaddaRamanuj-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/LaddaRamanuj)
+[![Email](https://img.shields.io/badge/Email-laddaramanuj@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:laddaramanuj@gmail.com)
