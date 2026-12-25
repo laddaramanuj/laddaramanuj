@@ -1,6 +1,6 @@
 # Hi, I'm Ramanuj Ladda 👋
 
-**Upcoming Product Engineer @ OpenGov**  
+**Upcoming @ OpenGov**  
 Too curious to stay in one lane. I turn messy, high-friction problems into live products.
 
 - 🔭 Building **[Agerce](https://agerce.com)**, so AI agents can pay for what they use, within a budget you set
