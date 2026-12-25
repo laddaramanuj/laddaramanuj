@@ -36,6 +36,6 @@ Too curious to stay in one lane. I turn messy, high-friction problems into live 
 ### Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-laddaramanuj.com-000000?style=flat-square&logo=vercel&logoColor=white)](https://laddaramanuj.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ramanuj_Ladda-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramanuj-ladda/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ramanuj_Ladda-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laddaramanuj/)
 [![X](https://img.shields.io/badge/X-@LaddaRamanuj-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/LaddaRamanuj)
 [![Email](https://img.shields.io/badge/Email-laddaramanuj@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:laddaramanuj@gmail.com)
