@@ -1,25 +1,26 @@
 # Hi, I'm Ramanuj Ladda 👋
 
-**0-to-1 AI Product Engineer · Incoming @ OpenGov (Jan 2027)**  
-Turning messy, high-friction operational problems into live AI and full-stack products.
+**Product Engineer @ OpenGov**  
+Too curious to stay in one lane. I turn messy, high-friction problems into live products.
 
-- 🔭 Currently building **Open-Commerce** — AI agents that shop and pay on your behalf
-- 🚀 Shipped **5 live products** serving **600+ users** across analytics, government workflows, mental health, retail, and campus ops
-- 🌐 Portfolio & Writing: [laddaramanuj.com](https://laddaramanuj.com)
+- 🔭 Building **[Agerce](https://agerce.com)**, so AI agents can pay for what they use, within a budget you set
+- 🚀 Shipped **5 products** serving **600+ users**
+- 🧭 Worked across mental health, fashion, education, government, hostel repairs, business data, deduplication, fraud detection and security
+- 🌐 Portfolio and writing: [laddaramanuj.com](https://laddaramanuj.com)
 - 📫 Reach me: [laddaramanuj@gmail.com](mailto:laddaramanuj@gmail.com)
 
 ---
 
-### Shipped Products
+### What I've Built
 
 | Product | What It Does | Impact |
 | :--- | :--- | :--- |
-| **Open-Commerce** | Autonomous AI agents that browse, shop, and pay for users | In active development |
-| **AnalytAI** | Multi-agent business analytics in plain English | Answers in ~1 min vs. a full working day |
-| **COEP CAS** | Automated faculty promotion & institutional paperwork | Cut 3–4 weeks of manual work to under 2 hours |
-| **Manasmitra** | 24/7 regional mental-health AI companion | 400+ users across Maharashtra |
-| **Pehav** | AI virtual trial room for fashion retailers | +25% conversion lift |
-| **Hostel Maintenance** | End-to-end complaint-to-repair tracking | Deployed across 10 hostels |
+| **[Agerce](https://agerce.com)** | Lets AI agents pay for the APIs they use, within your budget | Open to try |
+| **[AnalytAI](https://analytai.in)** | Answers business questions asked in plain English | Under a minute, down from 6–8 hours |
+| **COEP CAS** | Moved faculty promotions from paper to online | 3–4 weeks of work cut to under 2 hours |
+| **Manasmitra** | 24/7 mental-health AI companion | 400+ people across Maharashtra |
+| **[Pehav](https://pehav.com)** | AI trial room for fashion stores | +25% conversion on average |
+| **Hostel Maintenance** | Tracks repairs from complaint to fix | Running in 10 hostels |
 
 ---
 
